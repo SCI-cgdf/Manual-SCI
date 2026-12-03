@@ -998,11 +998,73 @@
           <tbody>
             <tr><td colspan="2"><span class="badge badge-blue">Criada</span></td><td>Denúncia aceita na aba Denúncias (Participa-DF). A demanda foi gerada e aguarda o Apoio completar o cadastro. A Autoridade ainda não pode encaminhá-la.</td></tr>
             <tr><td colspan="2"><span class="badge badge-wait">Aguardando análise</span></td><td>Cadastro concluído pelo Apoio (ou demanda registrada por + Nova Demanda). Está pronta para a Autoridade analisar e encaminhar.</td></tr>
+            <tr><td colspan="2"><span class="badge badge-done">Concluída - Duplicidade</span></td><td>A demanda foi marcada como duplicada de outra que já trata da mesma ocorrência. Sai da caixa de entrada e só aparece filtrando por esse status. Veja <em>Relacionar demandas duplicadas</em>, abaixo.</td></tr>
           </tbody>
         </table>
         <div class="callout callout-info">
           Demandas vindas do Participa-DF mostram o número da Ouvidoria (ex.: OUV-000109/2026) na coluna <strong>Número Ouvidoria</strong>. As criadas por <strong>+ Nova Demanda</strong> mostram "Criada na unidade".
         </div>
+        <!-- RELACIONAR DEMANDAS DUPLICADAS (Relacionar processo) -->
+        <div class="sec-title">Relacionar demandas duplicadas</div>
+        <div class="overview-card">
+          <p>Serve para quando a <strong>mesma demanda foi cadastrada mais de uma vez</strong> no SCI (a mesma ocorrência registrada em duas ou mais demandas). Nesse caso, o Apoio marca a repetida como <strong>duplicidade</strong>. A demanda nova é concluída e fica ligada à que já existe, sem gerar um segundo JAD para o mesmo fato.</p>
+        </div>
+        <div class="callout callout-warn">⚠ Só existe no módulo <strong>Demanda</strong> e só pode ser feito <strong>antes de a demanda virar JAD</strong>. Depois que a Autoridade encaminha, a opção deixa de existir.</div>
+        <div class="steps">
+          <div class="step-card">
+            <div class="step-num">1</div>
+            <div class="step-body">
+              <div class="step-title">Abrir a demanda nova</div>
+              <ul>
+                <li>Menu lateral → <strong>Demandas</strong> → clique na demanda que chegou por último (a que será concluída)</li>
+                <li>Na tela da demanda, clique em <strong>Relacionar processo</strong> (ao lado de <strong>Alterar demanda</strong>)</li>
+              </ul>
+            </div>
+          </div>
+          <div class="step-card">
+            <div class="step-num">2</div>
+            <div class="step-body">
+              <div class="step-title">Encontrar a demanda que já existe</div>
+              <ul>
+                <li>A tela pergunta: <em>"Qual demanda já trata desta mesma ocorrência?"</em></li>
+                <li>Busque por <strong>Identificador</strong> (número completo da demanda, do JAD ou do PIP) ou por <strong>Nome do envolvido</strong> (mínimo de 3 letras; o sistema procura o nome no relato das demandas da unidade) e clique na lupa</li>
+                <li>Ou use a lista de <strong>Sugestões</strong>: demandas da mesma origem, das mais parecidas para as menos parecidas</li>
+                <li>O selo <strong>"original de N demandas"</strong> indica que aquela demanda já tem outras marcadas como duplicadas dela</li>
+                <li>Clique em <strong>Comparar</strong> na demanda que parece ser a mesma</li>
+              </ul>
+            </div>
+          </div>
+          <div class="step-card">
+            <div class="step-num">3</div>
+            <div class="step-body">
+              <div class="step-title">Comparar os relatos</div>
+              <ul>
+                <li>As duas demandas aparecem lado a lado: à esquerda, <strong>"Esta demanda · será concluída"</strong>; à direita, <strong>"Demanda escolhida · já existente"</strong></li>
+                <li>Confira assunto, período da ocorrência, data de recebimento e relato</li>
+                <li>Se não for a mesma ocorrência, clique em <strong>Escolher outra demanda</strong></li>
+              </ul>
+            </div>
+          </div>
+          <div class="step-card">
+            <div class="step-num">4</div>
+            <div class="step-body">
+              <div class="step-title">Justificar e marcar como duplicidade</div>
+              <ul>
+                <li>Preencha a <strong>Justificativa</strong> (obrigatória, até 500 caracteres) explicando por que é a mesma ocorrência</li>
+                <li>Clique em <strong>Marcar como duplicidade</strong> e confirme em <strong>Sim, é duplicidade</strong></li>
+                <li>Status resultante: <span class="badge badge-done">Concluída - Duplicidade</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="callout callout-info">
+          <strong>O que acontece depois:</strong> a demanda <strong>sai da caixa de entrada</strong> e só reaparece se você filtrar o status <strong>Concluída - Duplicidade</strong> (ícone de funil → campo <strong>Status</strong> → <strong>Aplicar filtros</strong>; dá para marcar vários status juntos, por exemplo Aguardando análise, Criada e Concluída - Duplicidade). Ao abri-la, aparece o aviso <em>"Esta demanda foi concluída como duplicada da …"</em>, os botões Alterar demanda e Relacionar processo ficam desativados, e o quadro <strong>Processos relacionados</strong> mostra a demanda original, a justificativa e a data.
+        </div>
+        <div class="callout callout-warn">
+          <strong>Marcou errado?</strong> Abra a demanda (filtro <strong>Concluída - Duplicidade</strong>) e clique em <strong>Remover duplicidade</strong>. Preencha a <strong>Justificativa</strong> (obrigatória, até 500 caracteres) e confirme em <strong>Remover duplicidade</strong>. A demanda deixa de ser duplicada, volta para <span class="badge badge-wait">Aguardando análise</span> e retorna à caixa de entrada.
+        </div>
+        <!-- FIM: RELACIONAR DEMANDAS DUPLICADAS -->
+
         <div class="sec-title">Autuação Final no JAD</div>
         <div class="overview-card">
           <p>Após o ciclo completo de assinaturas, localize os JADs com status <span class="badge badge-done">Concluído</span>, faça o download da nota técnica assinada e autue o processo no SEI conforme a recomendação da Autoridade.</p>
