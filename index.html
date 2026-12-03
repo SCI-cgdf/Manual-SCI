@@ -724,7 +724,7 @@
             <div class="step-title">Completar a demanda (denúncia aceita)</div>
             <ul>
               <li>Menu lateral → <strong>Demandas</strong>. A demanda aparece com status <strong>Criada</strong> e o número da Ouvidoria na coluna <strong>Número Ouvidoria</strong></li>
-              <li>Clique no ícone de <strong>lápis (editar)</strong></li>
+              <li>Clique na linha da demanda para abri-la e depois em <strong>Alterar demanda</strong></li>
               <li>Preencha os campos como sempre: Tipo de documento, Origem, Documento Origem, Assunto, Âmbito funcional, Descrição, Demandante e Agente Envolvido</li>
               <li><strong>Não é preciso anexar nada:</strong> os anexos do Participa-DF já estão na demanda</li>
               <li>Clique em <strong>Salvar Demanda</strong></li>
@@ -914,7 +914,7 @@
 
         <div class="sec-title">Registrar Nova Demanda</div>
                 <div class="callout callout-info">
-          <strong>📥 Demandas vindas do Participa-DF:</strong> não use <strong>+ Nova Demanda</strong>. Aceite a denúncia na aba <strong>Denúncias</strong> e complete a demanda por <strong>Editar</strong>. Veja o módulo <em>Denúncias · Participa-DF</em>.
+          <strong>📥 Demandas vindas do Participa-DF:</strong> não use <strong>+ Nova Demanda</strong>. Aceite a denúncia na aba <strong>Denúncias</strong> e complete a demanda clicando na linha dela e depois em <strong>Alterar demanda</strong>. Veja o módulo <em>Denúncias · Participa-DF</em>.
         </div>
         <div class="steps">
           <div class="step-card">
@@ -982,14 +982,35 @@
         </div>
         <div class="callout callout-warn">⚠ A demanda só pode ser editada enquanto a Autoridade ainda não encaminhou. Após o encaminhamento, os dados ficam bloqueados. Corrija erros o quanto antes.</div>
 
-        <div class="sec-title">Ações no Painel</div>
+        <div class="sec-title">Lista de demandas</div>
         <table class="decision-table">
-          <thead><tr><th>Ação</th><th>Significado</th></tr></thead>
+          <thead><tr><th>Item</th><th>Significado</th></tr></thead>
           <tbody>
-            <tr><td>Ícone de olho</td><td>Visualiza todos os dados da demanda sem editar</td></tr>
-            <tr><td>Ícone de lápis</td><td>Edição disponível enquanto status = Criada ou Aguardando análise</td></tr>
+            <tr><td>Abrir uma demanda</td><td>Clique na linha da demanda. Os ícones de olho e de lápis saíram da lista</td></tr>
+            <tr><td>Total de registros</td><td>Aparece no topo da lista (ex.: "22 registros encontrados")</td></tr>
 <tr><td>Coluna Número Ouvidoria</td><td>Demandas vindas do Participa-DF mostram o número OUV. As criadas por + Nova Demanda mostram "Criada na unidade"</td></tr>
-            <tr><td>Filtros</td><td>Localiza demandas por identificador, assunto, documento de origem ou status</td></tr>
+            <tr><td>Coluna Status</td><td>O status aparece em etiqueta colorida</td></tr>
+            <tr><td>Descrição</td><td>Não aparece mais na lista. O relato completo fica dentro da demanda</td></tr>
+            <tr><td>Filtro (ícone de funil, no canto direito)</td><td>Filtra por Identificador, Documento de origem, Assunto e Status (dá para marcar vários status de uma vez). Clique em <strong>Aplicar filtros</strong>. O botão <strong>Limpar</strong> apaga os filtros</td></tr>
+          </tbody>
+        </table>
+        <div class="sec-title">Tela da demanda</div>
+        <div class="overview-card">
+          <p>Ao clicar na demanda, tudo fica em uma única tela (antes, o olho abria uma janela sem os anexos e, para editar, era preciso voltar à lista e clicar no lápis):</p>
+          <ul>
+            <li><strong>Número da demanda</strong> no topo, com botão para copiar, e o status ao lado</li>
+            <li><strong>Dados:</strong> Assunto, Origem, Recebida em, Período da ocorrência, Tipo de documento, Documento de origem, Âmbito funcional, Demandante e Agente envolvido</li>
+            <li><strong>Relato</strong> (antigo "Descrição") em destaque</li>
+            <li><strong>Anexos</strong>, com os botões <strong>Visualizar</strong> e <strong>Baixar</strong>, sem sair da demanda</li>
+            <li>Quadro <strong>Processos relacionados</strong></li>
+            <li>Link <strong>Voltar para a caixa de entrada</strong></li>
+          </ul>
+        </div>
+        <table class="decision-table">
+          <thead><tr><th>Botão (Apoio)</th><th>Para que serve</th></tr></thead>
+          <tbody>
+            <tr><td>Alterar demanda</td><td>Substitui o antigo lápis. Disponível enquanto o status for Criada ou Aguardando análise</td></tr>
+            <tr><td>Relacionar processo</td><td>Marca a demanda como duplicada de outra. Veja <em>Relacionar demandas duplicadas</em>, abaixo</td></tr>
           </tbody>
         </table>
         <div class="sec-title">Status da Demanda</div>
@@ -1009,7 +1030,16 @@
         <div class="overview-card">
           <p>Serve para quando a <strong>mesma demanda foi cadastrada mais de uma vez</strong> no SCI (a mesma ocorrência registrada em duas ou mais demandas). Nesse caso, o Apoio marca a repetida como <strong>duplicidade</strong>. A demanda nova é concluída e fica ligada à que já existe, sem gerar um segundo JAD para o mesmo fato.</p>
         </div>
-        <div class="callout callout-warn">⚠ Só existe no módulo <strong>Demanda</strong> e só pode ser feito <strong>antes de a demanda virar JAD</strong>. Depois que a Autoridade encaminha, a opção deixa de existir.</div>
+        <div class="callout callout-warn">⚠ Só existe no módulo <strong>Demanda</strong>. A demanda que chegou por último (a que será concluída) só pode ser marcada <strong>antes de virar JAD</strong>. Depois que a Autoridade encaminha, a opção deixa de existir. Já a demanda que já existe pode estar em qualquer fase, inclusive já tratada e transformada em JAD ou PIP.</div>
+        <div class="callout callout-warn">
+          <strong>🚫 Use APENAS para demandas repetidas.</strong> Não use para:
+          <ul>
+            <li>fatos diferentes envolvendo o mesmo servidor;</li>
+            <li>fatos parecidos ou conexos;</li>
+            <li>informações novas ou complementares sobre o caso.</li>
+          </ul>
+          Na dúvida, não marque. Cada demanda segue o seu fluxo normal.
+        </div>
         <div class="steps">
           <div class="step-card">
             <div class="step-num">1</div>
@@ -1289,8 +1319,8 @@
             <div class="step-body">
               <div class="step-title">Revisar a Demanda</div>
               <ul>
-                <li>Clique no ícone de olho para visualizar os detalhes</li>
-                <li>Leia descrição, origem, assunto e documentos anexados</li>
+                <li>Clique na linha da demanda para abri-la</li>
+                <li>Confira os dados, o <strong>Relato</strong> e os <strong>Anexos</strong> (botões Visualizar e Baixar, sem sair da demanda)</li>
               </ul>
             </div>
           </div>
@@ -1298,12 +1328,18 @@
             <div class="step-num">3</div>
             <div class="step-body">
               <div class="step-title">Encaminhar a Demanda</div>
-              <ul><li>Clique no ícone de encaminhamento (seta) ao lado da demanda</li></ul>
+              <ul>
+                <li>Na tela da demanda, clique em <strong>Tratar demanda</strong> (canto superior direito). O ícone de seta saiu da lista</li>
+                <li>O topo da tela mostra um resumo: Assunto, Tipo de documento, Documento de origem e Status</li>
+                <li>Em <strong>Para onde encaminhar?</strong>, escolha uma opção da tabela abaixo e clique em <strong>Encaminhar</strong>. O botão só fica ativo depois que uma opção é escolhida</li>
+                <li>O texto do encaminhamento cita o número do documento de origem (ex.: OUV-328138/2026)</li>
+                <li><strong>Cancelar</strong> ou <strong>Voltar para a demanda</strong> retornam à demanda sem encaminhar</li>
+              </ul>
               <table class="decision-table" style="margin-top:8px">
                 <thead><tr><th>Opção</th><th>Quando usar</th></tr></thead>
                 <tbody>
                   <tr><td>→ Juízo de Admissibilidade</td><td>Conduta de agente público e/ou ente privado</td></tr>
-                  <tr><td>→ Triagem TCE</td><td>Indícios de dano ao erário</td></tr>
+                  <tr><td>→ Triagem de Tomada de Contas Especial</td><td>Indícios de dano ao erário</td></tr>
                   <tr><td>→ Ambos</td><td>Conduta funcional + recursos públicos</td></tr>
                 </tbody>
               </table>
