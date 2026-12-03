@@ -727,7 +727,7 @@
               <li>Clique na linha da demanda para abri-la e depois em <strong>Alterar demanda</strong></li>
               <li>Preencha os campos como sempre: Tipo de documento, Origem, Documento Origem, Assunto, Âmbito funcional, Descrição, Demandante e Agente Envolvido</li>
               <li><strong>Não é preciso anexar nada:</strong> os anexos do Participa-DF já estão na demanda</li>
-              <li>Clique em <strong>Salvar Demanda</strong></li>
+              <li>Clique em <strong>Salvar alterações</strong></li>
             </ul>
           </div>
         </div>
@@ -932,13 +932,16 @@
             <div class="step-body">
               <div class="step-title">Preencher os Dados da Demanda</div>
               <ul>
-                <li><strong>Documento/Processo vinculado</strong> (opcional): número do processo SEI já existente que deu origem à demanda (ex.: processo de uma denúncia que já tramita no SEI). Caso a demanda ainda não tenha processo SEI, deixe em branco.</li>
-                <li><strong>Tipo de documento</strong> (obrigatório): Denúncia, Ofício, Carta, Circular etc.</li>
-                <li><strong>Origem da Demanda</strong> (obrigatório): ex. Ouvidoria Geral do DF, MPDFT</li>
-                <li><strong>Documento Origem</strong> (obrigatório): número do documento (ex.: OUV-070846/2026)</li>
+                <li>Bloco <strong>Identificação</strong>:</li>
+                <li><strong>Tipo de documento da demanda</strong> (obrigatório): Denúncia, Ofício, Carta, Circular etc.</li>
+                <li><strong>Origem da demanda</strong> (obrigatório): ex. Ouvidoria Geral do DF, MPDFT</li>
+                <li><strong>Documento de origem</strong> (obrigatório): número do documento (ex.: OUV-070846/2026)</li>
+                <li><strong>Documentos/processos vinculados</strong> (opcional): número do processo SEI já existente que deu origem à demanda (ex.: processo de uma denúncia que já tramita no SEI). Caso a demanda ainda não tenha processo SEI, deixe em branco. Para informar mais de um, clique em <strong>Adicionar outro</strong>.</li>
+                <li>Bloco <strong>Ocorrência</strong>:</li>
                 <li><strong>Assunto</strong> (obrigatório): selecione da lista predefinida</li>
-                <li><strong>Âmbito funcional</strong> (obrigatório): órgão ou setor onde a irregularidade teria ocorrido</li>
-                <li><strong>Descrição</strong> (obrigatório — até 1.000 caracteres)</li>
+                <li><strong>Âmbito funcional da ocorrência</strong> (obrigatório): órgão ou setor onde a irregularidade teria ocorrido</li>
+                <li><strong>Descrição</strong> (obrigatório — até 1.000 caracteres). Na tela da demanda, esse texto aparece como <strong>Relato</strong></li>
+                <li><strong>Início da ocorrência</strong> e <strong>Término da ocorrência</strong> (opcionais): preencha se souber</li>
               </ul>
             </div>
           </div>
@@ -952,9 +955,9 @@
             <div class="step-body">
               <div class="step-title">Informar Demandante e Agente Envolvido</div>
               <ul>
+                <li>Bloco <strong>Envolvidos</strong>:</li>
                 <li><strong>Demandante:</strong> Anônimo ou Identificado</li>
                 <li><strong>Agente Envolvido:</strong> Agente Público, Privado, Ambos ou Nenhum</li>
-                <li><strong>Data/período da ocorrência:</strong> preencha se souber (não bloqueante)</li>
               </ul>
             </div>
           </div>
@@ -963,6 +966,7 @@
             <div class="step-body">
               <div class="step-title">Adicionar Anexos (Opcional)</div>
               <ul>
+                <li>Bloco <strong>Anexos</strong>: clique em <strong>Escolher arquivos</strong></li>
                                 <li>Formatos: txt, pdf, png, xlsx, docx, jpg, jpeg, mp3, mp4 · Limite: 25 MB por arquivo (nome com até 100 caracteres, incluindo ponto e extensão)</li>
                 <li>Em demandas vindas da aba Denúncias, os anexos já são importados: não anexe novamente</li>
 <li>Em demandas criadas por <strong>+ Nova Demanda</strong>, sempre anexe o documento original que gerou a demanda</li>
@@ -974,7 +978,7 @@
             <div class="step-body">
               <div class="step-title">Cadastrar e Confirmar</div>
               <ul>
-                <li>Revise todos os campos e clique em <strong>"Cadastrar Demanda"</strong></li>
+                <li>Revise todos os campos e clique em <strong>"Cadastrar demanda"</strong> (ou em <strong>Cancelar</strong> para sair sem cadastrar)</li>
                 <li>Status resultante: <span class="badge badge-wait">Aguardando análise</span></li>
               </ul>
             </div>
@@ -1009,7 +1013,7 @@
         <table class="decision-table">
           <thead><tr><th>Botão (Apoio)</th><th>Para que serve</th></tr></thead>
           <tbody>
-            <tr><td>Alterar demanda</td><td>Substitui o antigo lápis. Disponível enquanto o status for Criada ou Aguardando análise</td></tr>
+            <tr><td>Alterar demanda</td><td>Substitui o antigo lápis. Disponível enquanto o status for Criada ou Aguardando análise. Abre o formulário com os mesmos blocos do cadastro (Identificação, Ocorrência, Envolvidos e Anexos). Para gravar, clique em <strong>Salvar alterações</strong>. Atenção: incluir ou remover anexos é salvo na hora, mesmo sem clicar em Salvar alterações</td></tr>
             <tr><td>Relacionar processo</td><td>Marca a demanda como duplicada de outra. Veja <em>Relacionar demandas duplicadas</em>, abaixo</td></tr>
           </tbody>
         </table>
